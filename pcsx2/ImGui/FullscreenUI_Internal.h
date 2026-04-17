@@ -180,6 +180,7 @@ namespace FullscreenUI
 		BIOS,
 		Emulation,
 		Graphics,
+		PostProcessing,
 		OSD,
 		Audio,
 		MemoryCard,
@@ -209,7 +210,6 @@ namespace FullscreenUI
 		HardwareFixes,
 		UpscalingFixes,
 		TextureReplacement,
-		PostProcessing,
 		MediaCapture,
 		Advanced,
 	};
@@ -446,9 +446,9 @@ namespace FullscreenUI
 	void DrawGraphicsHardwareFixesSettings(SettingsInterface* bsi);
 	void DrawGraphicsUpscalingFixesSettings(SettingsInterface* bsi);
 	void DrawGraphicsTextureReplacementSettings(SettingsInterface* bsi);
-	void DrawGraphicsPostProcessingSettings(SettingsInterface* bsi);
 	void DrawGraphicsMediaCaptureSettings(SettingsInterface* bsi);
 	void DrawGraphicsAdvancedSettings(SettingsInterface* bsi, GSRendererType effective_renderer, bool supports_extended_upscales);
+	void DrawPostProcessingSettingsPage();
 	void DrawOSDSettingsPage();
 	void DrawAudioSettingsPage();
 	void DrawMemoryCardSettingsPage();
