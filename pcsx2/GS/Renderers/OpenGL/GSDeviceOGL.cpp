@@ -3817,11 +3817,13 @@ bool GSDeviceOGL::DoLibrashader(GSTexture* sTex, GSTexture* dTex)
 	{
 		Console.ErrorFmt("librashader: OpenGL frame rendering failed: {}", GetLibrashaderError(err));
 		GLState::Invalidate();
+		GLProgram::ResetLastProgram();
 		return false;
 	}
 
 	// librashader binds its own program/FBO/samplers so all our caches lie.
 	GLState::Invalidate();
+	GLProgram::ResetLastProgram();
 	return true;
 }
 
